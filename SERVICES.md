@@ -1,5 +1,5 @@
 # Available Services
-276 services and counting...
+280 services and counting...
 
 [1](#1)
 [A](#A)
@@ -72,6 +72,7 @@
 - [coqui-ai](https://tts.readthedocs.io/en/latest/inference.html) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/coqui-ai.yml)): Collection of ai models for speech recognition and synthesis
 - [coredns](https://coredns.io/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/coredns.yml)): A fast and flexible DNS server with plugin support
 - [couchdb](https://hub.docker.com/_/couchdb) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/couchdb.yml)): CouchDB is a database that uses JSON for documents, an HTTP API, & JavaScript/declarative indexing
+- [crawl4ai](https://github.com/unclecode/crawl4ai) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/crawl4ai.yml)): LLM-friendly web crawler and scraper with a Docker API server
 - [crowdsec-traefik-bouncer](https://plugins.traefik.io/plugins/6335346ca4caa9ddeffda116/crowdsec-bouncer-traefik-plugin) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/crowdsec-traefik-bouncer.yml)): Traefik Bouncer for CrowdSec
 - [crowdsec](https://github.com/crowdsecurity/crowdsec) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/crowdsec.yml)): Detects and blocks malicious behavior on servers
 - [cup](https://github.com/sergi0g/cup) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/cup.yml)): The easiest way to manage your container updates.
@@ -121,7 +122,7 @@
 - [frigate-coral](https://docs.frigate.video/frigate/installation/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/frigate-coral.yml)): Container for running frigate with coral edge tpu support
 - [frigate-cpu](https://docs.frigate.video/frigate/installation/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/frigate-cpu.yml)): frigate nvr with cpu only
 - [frigate-nvidia](https://docs.frigate.video/frigate/installation/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/frigate-nvidia.yml)): Container for running frigate with nvidia gpu support
-- [fulltext-rss](https://christitus.com/why-we-dont-browse-the-internet-anymore/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/fulltext-rss.yml)): Generates full-text rss feeds from partial feeds
+- [fulltext-rss](https://github.com/heussd/fivefilters-full-text-rss-docker) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/fulltext-rss.yml)): DEPRECATED - Full-text RSS uses unpatched PHP 5.6. Do not use for new deployments or expose to untrusted clients.
 
 
 ## G
@@ -198,7 +199,7 @@
 ## M
 - [mailhog](https://github.com/mailhog/MailHog) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/mailhog.yml)): Mail testing tool for developers
 - [mailrise](https://github.com/YoRyan/mailrise) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/mailrise.yml)): email smtp relay service for apprise notifications
-- [maintainerr](https://github.com/jorenn92/Maintainerr) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/maintainerr.yml)): managing media library
+- [maintainerr](https://github.com/Maintainerr/Maintainerr) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/maintainerr.yml)): managing media library
 - [makemkv](https://github.com/jlesage/docker-makemkv) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/makemkv.yml)): Fully automated container for MakeMKV with Web GUI
 - [manyfold](https://github.com/manyfold3d/manyfold) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/manyfold.yml)): A self-hosted digital asset manager for 3d print files
 - [mariadb](https://hub.docker.com/_/mariadb) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/mariadb.yml)): Shared MariaDB database server for multiple services
@@ -251,10 +252,11 @@
 - [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/paperless-ngx.yml)): Document management system
 - [pgadmin](https://www.pgadmin.org/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/pgadmin.yml)): Web-based postgresql administration tool
 - [photoprism](https://github.com/photoprism/photoprism) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/photoprism.yml)): Personal photo management software
-- [phpmyadmin](https://hub.docker.com/r/phpmyadmin/phpmyadmin) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/phpmyadmin.yml)): Web-based mysql and mariadb database management tool
+- [phpmyadmin](https://hub.docker.com/_/phpmyadmin) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/phpmyadmin.yml)): Web-based MySQL and MariaDB database management tool
 - [pihole](https://github.com/pi-hole/docker-pi-hole/blob/master/README.md) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/pihole.yml)): Network-wide ad blocker and dns sinkhole
 - [pinchflat](https://github.com/kieraneglin/pinchflat) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/pinchflat.yml)): Pinchflat is a self-hosted app for downloading YouTube content built using yt-dlp
 - [pingvin-share](https://github.com/stautonico/pingvin-share) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/pingvin-share.yml)): File-sharing platform
+- [pipelines](https://github.com/open-webui/pipelines) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/pipelines.yml)): Open WebUI Pipelines OpenAI-compatible function and filter backend
 - [playit-docker](https://github.com/mafen/playit-docker) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/playit-docker.yml)): An agent to expose local game servers to the internet using playit proxy service.
 - [plex](https://github.com/plexinc/pms-docker) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/plex.yml)): Media server for streaming movies, tv shows, and music
 - [pocketbase](https://pocketbase.io/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/pocketbase.yml)): Open Source realtime backend in 1 file
@@ -262,6 +264,7 @@
 - [portainer](https://github.com/portainer/portainer) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/portainer.yml)): Lightweight container management ui
 - [postfix](https://github.com/juanluisbaptiste/docker-postfix) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/postfix.yml)): Mail transfer agent (mta) for sending and receiving emails
 - [postgres](https://hub.docker.com/_/postgres) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/postgres.yml)): Shared PostgreSQL database server for multiple services
+- [postiz](https://github.com/gitroomhq/postiz-app) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/postiz.yml)): Postiz is an open-source social media scheduling and management tool.
 - [postman](https://github.com/hoppscotch/hoppscotch) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/postman.yml)): Hoppscotch - Open-source API development ecosystem (Postman alternative)
 - [prestashop](https://hub.docker.com/r/prestashop/prestashop/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/prestashop.yml)): E-commerce platform
 - [prometheus-alertmanager](https://github.com/prometheus/alertmanager) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/prometheus-alertmanager.yml)): Manages alerts from prometheus monitoring
@@ -303,12 +306,13 @@
 - [samba](https://github.com/ServerContainers/samba) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/samba.yml)): Provides file and print services for windows clients
 - [scrypted](https://github.com/koush/scrypted) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/scrypted.yml)): Home automation platform
 - [sd-web](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/sd-web.yml)): stable diffusion web interface for ai images
-- [searxng](https://github.com/searxng/searxng-docker) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/searxng.yml)): Self-hosted metasearch engine
+- [searxng](https://docs.searxng.org/admin/installation-docker.html) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/searxng.yml)): Self-hosted metasearch engine
 - [seerr](https://docs.seerr.dev/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/seerr.yml)): Media request and discovery tool for Plex, Jellyfin, and Emby
 - [semaphore](https://docs.ansible-semaphore.com/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/semaphore.yml)): UI and API for Ansible,Terraform/OpenTofu/Terragrunt
 - [sftp-server](https://github.com/drakkan/sftpgo) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/sftp-server.yml)): Secure ftp server
 - [shlink](https://shlink.io/documentation/install-docker-image/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/shlink.yml)): Self-Hosted URL shortener.
 - [snapdrop](https://docs.linuxserver.io/images/docker-pairdrop/) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/snapdrop.yml)): PairDrop - Web-based file sharing tool for local networks (Snapdrop fork with improvements)
+- [solidping](https://github.com/fclairamb/solidping) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/solidping.yml)): Uptime and synthetic monitoring with status pages, incidents and on-call alerts
 - [sonarr](https://hub.docker.com/r/linuxserver/sonarr) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/sonarr.yml)): Manages tv show collections and downloads
 - [spacebin](https://github.com/lukewhrit/spacebin) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/spacebin.yml)): spacebin: text sharing for the final frontier (Pastebin alternative)
 - [speedtest-tracker](https://github.com/alexjustesen/speedtest-tracker) ([yml](https://github.com/traefikturkey/onramp/tree/main/services-available/speedtest-tracker.yml)): Scheduled internet speed testing dashboard

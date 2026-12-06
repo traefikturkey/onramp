@@ -14,7 +14,7 @@ services:
     restart: ${RACKULA_RESTART:-unless-stopped}
     mem_limit: ${RACKULA_MEM_LIMIT:-128m}
     healthcheck:
-      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:80/"]
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:8080/"]
       interval: 30s
       timeout: 5s
       retries: 3

@@ -3,11 +3,14 @@
 > managing media library
 
 ## Links
-- [Official Repository](https://github.com/jorenn92/Maintainerr)
+- [Official Repository](https://github.com/Maintainerr/Maintainerr)
 - [Service Configuration](https://github.com/traefikturkey/onramp/tree/main/services-available/maintainerr.yml)
 
 ## Docker Images
-- `ghcr.io/jorenn92/maintainerr:${MAINTAINERR_DOCKER_TAG:-latest}`
+
+Images before 3.0 were published as `ghcr.io/jorenn92/maintainerr`. If you set `MAINTAINERR_DOCKER_TAG` to a 2.x tag, change it to a 3.x tag or remove it, and back up the data directory before the first 3.x start: 3.0 migrates the database and 2.x cannot read it afterwards.
+
+- `ghcr.io/maintainerr/maintainerr:${MAINTAINERR_DOCKER_TAG:-latest}`
 
 ## Environment Variables
 
@@ -51,11 +54,11 @@
 
 ```bash
 # Enable the service
-make enable maintainerr
+make enable-service maintainerr
 
 # Configure environment variables (if needed)
-make scaffold maintainerr
+make edit-env maintainerr
 
 # Start the service
-make up
+make start-service maintainerr
 ```
