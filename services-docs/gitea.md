@@ -4,7 +4,7 @@
 
 ## Links
 - [Official Repository](https://github.com/go-gitea/gitea)
-- [Official Documentation](https://docs.gitea.io/en-us/install-with-docker/#environments-variables)
+- [Official Documentation](https://docs.gitea.com/installation/install-with-docker)
 - [Service Configuration](https://github.com/traefikturkey/onramp/tree/main/services-available/gitea.yml)
 
 ## Docker Images
